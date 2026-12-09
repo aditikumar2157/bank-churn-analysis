@@ -9,6 +9,18 @@ Balance,Low,3692,526,14.25
 Geography,Germany,2509,814,32.44
 Geography,Spain,2477,413,16.67
 Geography,France,5014,810,16.15
+Geography and age,Germany / 45–59,565,373,66.02
+Geography and age,France / 45–59,806,350,43.42
+Geography and age,Germany / 60+,123,51,41.46
+Geography and age,Spain / 45–59,443,174,39.28
+Geography and age,France / 60+,274,68,24.82
+Geography and age,Germany / 30–44,1449,343,23.67
+Geography and age,Spain / 60+,129,28,21.71
+Geography and age,Germany / 18–29,372,47,12.63
+Geography and age,Spain / 30–44,1502,179,11.92
+Geography and age,France / 30–44,3068,347,11.31
+Geography and age,Spain / 18–29,403,32,7.94
+Geography and age,France / 18–29,866,45,5.2
 Overall,All customers,10000,2037,20.37
 Products,4,60,60,100.0
 Products,3,266,220,82.71
