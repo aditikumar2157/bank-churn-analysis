@@ -77,7 +77,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--workbook", type=Path)
-    source.add_argument("--demo", action="store_true", help="Use six fictional records")
+    source.add_argument("--demo", action="store_true", help="Use a six-row example dataset")
     parser.add_argument("--output", type=Path, default=Path("segment_results.csv"))
     args = parser.parse_args()
     customers = load_customers(args.workbook) if args.workbook else [
