@@ -20,7 +20,7 @@ Investigate the geography gap and test whether an offer for a relevant second pr
 
 ## Presentation and project files
 
-[Full chart-led presentation](case-study.html) · [Validated aggregate data](segment_results.csv)
+[Full chart-led presentation](https://aditikumar2157.github.io/bank-churn-analysis/case-study.html) · [Validated aggregate data](segment_results.csv)
 
 The presentation carries the validated analysis from the business question through market, age, product and balance findings to a proposed retention experiment.
 
@@ -43,4 +43,4 @@ The demo uses six fictional records to exercise the workflow, including age and 
 - The loader checks unique customer IDs and valid inputs, then passes only the analysis fields into an in-memory database. An independent Python tally checks all SQL counts, exits and rounded rates.
 - The workbook has no observation window or event timing used in this analysis, so the rates describe the sample and do not estimate future churn.
 
-[SQL queries](analysis.sql) · [Validated results](segment_results.csv) · [Full presentation](case-study.html)
+[SQL queries](analysis.sql) · [Validated results](segment_results.csv) · [Full presentation](https://aditikumar2157.github.io/bank-churn-analysis/case-study.html)
