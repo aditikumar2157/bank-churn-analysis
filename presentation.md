@@ -34,6 +34,18 @@ The segment patterns suggest questions for follow-up
 
 - **Investigate geography.** Check whether product mix, customer tenure or service differences help explain Germany’s higher rate.
 - **Run a controlled pilot.** Compare a relevant second-product offer with a control group and track exits and complaints.
-- **Reconcile the baseline.** SQLite and an independent Python tally agreed on the counts and churn rates for all 15 segments.
+- **Reconcile the baseline.** SQLite and an independent Python tally agreed on the counts and churn rates for all 27 segments.
 
 Source  ·  analysis.sql, run.py and segment_results.csv.
+
+---
+
+## Germany had the highest churn within each age band
+
+| Market | Ages 45–59 | Exits / customers |
+| --- | ---: | ---: |
+| Germany | 66.02% | 373 / 565 |
+| France | 43.42% | 350 / 806 |
+| Spain | 39.28% | 174 / 443 |
+
+The geographic gap persists within broad age bands. Further analysis could examine tenure and product mix.
