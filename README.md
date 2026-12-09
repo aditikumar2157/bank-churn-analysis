@@ -18,6 +18,12 @@ Germany had the highest rate within each of the four age bands in this sample. A
 
 Investigate the geography gap and test whether an offer for a relevant second product improves retention. Segment rates describe associations in this sample. A controlled pilot would be needed to estimate the effect of an offer.
 
+## Presentation and project files
+
+[Full chart-led presentation](case-study.html) · [Validated aggregate data](segment_results.csv)
+
+The presentation carries the validated analysis from the business question through market, age, product and balance findings to a proposed retention experiment.
+
 ## Run the analysis
 
 With Python 3.10+ and from the repository root:
@@ -37,4 +43,4 @@ The demo uses six fictional records to exercise the workflow, including age and 
 - The loader checks unique customer IDs and valid inputs, then passes only the analysis fields into an in-memory database. An independent Python tally checks all SQL counts, exits and rounded rates.
 - The workbook has no observation window or event timing used in this analysis, so the rates describe the sample and do not estimate future churn.
 
-[SQL queries](analysis.sql) · [Validated results](segment_results.csv) · [Presentation](presentation.md)
+[SQL queries](analysis.sql) · [Validated results](segment_results.csv) · [Full presentation](case-study.html)
