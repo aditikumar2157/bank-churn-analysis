@@ -50,7 +50,8 @@ def reconcile(customers, results):
         age_band = "18–29" if age <= 29 else "30–44" if age <= 44 else "45–59" if age <= 59 else "60+"
         balance_band = "High" if balance >= 100000 else "Medium" if balance >= 50000 else "Low"
         for key in (("Overall", "All customers"), ("Geography", geography),
-                    ("Products", str(products)), ("Age", age_band), ("Balance", balance_band)):
+                    ("Products", str(products)), ("Age", age_band), ("Balance", balance_band),
+                    ("Geography and age", f"{geography} / {age_band}")):
             counts[key] += 1
             exits[key] += exited
 
