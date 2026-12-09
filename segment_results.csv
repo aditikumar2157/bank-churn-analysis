@@ -1,0 +1,16 @@
+dimension,segment,customers,exits,churn_pct
+Age,45–59,1814,897,49.45
+Age,60+,526,147,27.95
+Age,30–44,6019,869,14.44
+Age,18–29,1641,124,7.56
+Balance,High,4799,1211,25.23
+Balance,Medium,1509,300,19.88
+Balance,Low,3692,526,14.25
+Geography,Germany,2509,814,32.44
+Geography,Spain,2477,413,16.67
+Geography,France,5014,810,16.15
+Overall,All customers,10000,2037,20.37
+Products,4,60,60,100.0
+Products,3,266,220,82.71
+Products,1,5084,1409,27.71
+Products,2,4590,348,7.58
