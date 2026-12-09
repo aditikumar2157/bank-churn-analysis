@@ -14,6 +14,8 @@ A SQLite case study by Aditi Kumar on which customer segments accounted for the 
 
 Germany had the highest churn rate and roughly the same exit volume as France. Customers aged 45–59 had the highest rate among the four age bands. Among product counts, two-product customers had the lowest observed rate. The four-product group had 60 exits among 60 customers, so its size matters when interpreting the result.
 
+Germany had the highest rate within each of the four age bands in this sample. Among customers aged 45–59, the rate was **66.02%** in Germany (373/565), **43.42%** in France (350/806), and **39.28%** in Spain (174/443). This comparison accounts for broad age bands only.
+
 Investigate the geography gap and test whether an offer for a relevant second product improves retention. Segment rates describe associations in this sample. A controlled pilot would be needed to estimate the effect of an offer.
 
 ## Run the analysis
