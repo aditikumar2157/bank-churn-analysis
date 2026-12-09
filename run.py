@@ -1,4 +1,4 @@
-"""Load the workbook, run SQLite queries and reconcile the segment counts."""
+"""Run the churn query on the workbook or six demo rows."""
 import argparse
 import csv
 import sqlite3
@@ -24,7 +24,7 @@ def load_customers(path):
         )]
         customers = []
         ids = set()
-        for row in rows:
+        for row_number, row in enumerate(rows, start=2):
             key, geography, age, balance, products, exited = (row[i] for i in columns)
             if key is None:
                 if any(value is not None for value in (geography, age, balance, products, exited)):
@@ -33,7 +33,7 @@ def load_customers(path):
             if (key in ids or not geography or not whole_number(age, 18)
                     or not isinstance(balance, (int, float)) or balance < 0
                     or not whole_number(products, 1) or exited not in (0, 1)):
-                raise ValueError(f"Invalid customer record at data row {len(customers) + 1}")
+                raise ValueError(f"Invalid customer record on workbook row {row_number}")
             ids.add(key)
             customers.append((geography, int(age), balance, int(products), int(exited)))
         if not customers:
@@ -43,11 +43,19 @@ def load_customers(path):
         workbook.close()
 
 
-def reconcile(customers, results):
+def check_results(customers, results):
+    # Count each group in Python so the SQL output has an independent check.
     counts = Counter()
     exits = Counter()
     for geography, age, balance, products, exited in customers:
-        age_band = "18–29" if age <= 29 else "30–44" if age <= 44 else "45–59" if age <= 59 else "60+"
+        if age < 30:
+            age_band = "18–29"
+        elif age < 45:
+            age_band = "30–44"
+        elif age < 60:
+            age_band = "45–59"
+        else:
+            age_band = "60+"
         balance_band = "High" if balance >= 100000 else "Medium" if balance >= 50000 else "Low"
         for key in (("Overall", "All customers"), ("Geography", geography),
                     ("Products", str(products)), ("Age", age_band), ("Balance", balance_band),
@@ -86,7 +94,7 @@ def main():
         result = db.execute((ROOT / "analysis.sql").read_text(encoding="utf-8"))
         rows = result.fetchall()
         header = [column[0] for column in result.description]
-    reconcile(customers, rows)
+    check_results(customers, rows)
     with args.output.open("w", newline="", encoding="utf-8") as output:
         writer = csv.writer(output)
         writer.writerow(header)
