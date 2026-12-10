@@ -2,7 +2,7 @@
 
 I used SQL to see which groups of customers were most likely to leave in a dataset of 10,000 retail bank customers. I compared churn by country, age, balance, and product count, then looked at country and age together to see whether the country gap showed up within age groups.
 
-[Slides](https://aditikumar2157.github.io/bank-churn-analysis/slides.html) · [SQL queries](analysis.sql) · [Results](segment_results.csv)
+[Slides](https://aditikumar2157.github.io/bank-churn-analysis/slides.html) · [Tableau dashboard](https://aditikumar2157.github.io/bank-churn-analysis/tableau.html) · [SQL queries](analysis.sql) · [Results](segment_results.csv)
 
 | Group | Customers | Exits | Churn |
 | --- | ---: | ---: | ---: |
